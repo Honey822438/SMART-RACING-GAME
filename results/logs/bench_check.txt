@@ -1,0 +1,9 @@
+racing_bench - writing raw results to /src/results
+  -> results/env.txt
+Experiment 4 - Event priority queue
+  -> results/exp4_events.csv
+  n=1000     insert     0.096 ms  extract     0.162 ms  pops 1174  order OK
+  n=10000    insert     1.432 ms  extract     2.412 ms  pops 12088  order OK
+  n=100000   insert    14.446 ms  extract    43.605 ms  pops 119979  order OK
+  n=1000000  insert   203.453 ms  extract  1206.083 ms  pops 1200593  order OK
+All correctness checks passed.

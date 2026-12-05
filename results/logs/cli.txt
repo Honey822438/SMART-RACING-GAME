@@ -1,0 +1,56 @@
+Smart Racing Championship - headless championship (2 laps per race)
+
+Race 1 - Coastal Speedway (events seed 1001), ended at 256.15 s
+   [ 40.05] shortcut 20 closed
+   [ 60.05] road 17 blocked
+   [ 76.05] NitroBooster rejected: pickup already active (target 18)
+   [ 85.05] fuel station 20 closed
+   [ 86.05] oil spill on road 31
+   [ 91.05] oil spill on road 30
+   [106.05] road 7 blocked
+   [125.05] speed limit on road 32
+   Pos Racer          Status      Time(s)   BestLap Stops Nitro   Dist  Pts
+   1   Opp2-Shortcut  finished     228.65    107.45     3     1   4469   25
+   2   Player         finished     229.25    107.45     3     1   4525   18
+   3   Opp3-Shortest  finished     232.00    110.65     2     1   4425   15
+   4   Opp1-Fixed     finished     256.15    107.45     3     1   5138   12
+
+Race 2 - Twin Lakes (events seed 1002), ended at 275.80 s
+   [ 39.05] fuel station 21 closed
+   [ 40.05] shortcut 29 closed
+   [ 48.05] road 20 blocked
+   [ 62.05] oil spill on road 4
+   [ 99.05] speed limit on road 4
+   [132.05] oil spill on road 17
+   [157.00] road 20 blocked
+   Pos Racer          Status      Time(s)   BestLap Stops Nitro   Dist  Pts
+   1   Opp3-Shortest  finished     263.30    131.60     2     1   4992   25
+   2   Player         finished     264.70    128.20     2     3   5447   18
+   3   Opp2-Shortcut  finished     268.30    129.50     2     1   5240   15
+   4   Opp1-Fixed     finished     275.80    135.15     2     1   5590   12
+
+Race 3 - Downtown Grid (events seed 1003), ended at 397.60 s
+   [ 16.00] road 0 blocked
+   [ 30.00] speed limit on road 33
+   [ 32.00] fuel station 16 closed
+   [ 40.05] shortcut 40 closed
+   [ 60.05] oil spill on road 4
+   [124.05] road 28 blocked
+   [185.00] oil spill on road 4
+   Pos Racer          Status      Time(s)   BestLap Stops Nitro   Dist  Pts
+   1   Player         finished     340.40    169.65     2     1   7144   25
+   2   Opp2-Shortcut  finished     340.40    169.65     2     1   7144   18
+   3   Opp3-Shortest  finished     377.55    181.65     2     2   7144   15
+   4   Opp1-Fixed     finished     397.60    184.65     3     1   8084   12
+
+Final standings after 3 races:
+   Pos Racer           Pts Wins SumPos  BestLap
+   1   Player           61    1      5   107.45
+   2   Opp2-Shortcut    58    1      6   107.45
+   3   Opp3-Shortest    55    1      7   110.65
+   4   Opp1-Fixed       36    0     12   107.45
+   Merge sort comparisons 5, moves/swaps 8
+   Quick sort comparisons 15, moves/swaps 4
+   Heap sort  comparisons 7, moves/swaps 6
+   Top-3 via size-k heap: Player Opp2-Shortcut Opp3-Shortest  (comparisons 6)
+   All sorts + top-k agree: yes

@@ -1,0 +1,56 @@
+Smart Racing Championship - CLI explore
+circuit1 "Coastal Speedway": V=24 E=33 checkpoints=10 shortcuts=2 fuel=2 nitro=2 deadEnds=1  [valid]
+   BFS from start: 24 vertices reachable, checkpoints 10/10
+   DFS: cycle=yes (back edge 3), components=1, dead ends: 17
+   lap route choices (bounded DFS): 864
+   Balanced lap: 14 edges  dist   2092  time  102.9 s  fuel  71.0  cost 27.9020 | expanded D=51 A*=26  relaxed D=59 A*=42  costs equal: yes
+   Speed    lap: 14 edges  dist   2073  time  100.2 s  fuel  75.2  cost 41.5415 | expanded D=50 A*=28  relaxed D=58 A*=42  costs equal: yes
+   Economy  lap: 14 edges  dist   2100  time  112.8 s  fuel  62.4  cost 36.0934 | expanded D=49 A*=27  relaxed D=56 A*=42  costs equal: yes
+   Safety   lap: 17 edges  dist   2487  time  105.5 s  fuel  88.9  cost 23.9266 | expanded D=51 A*=29  relaxed D=62 A*=46  costs equal: yes
+   Speed    DP     pickups: value 13 cost 31 (B=40) | fuel plan: feasible, 2 stop(s), 6 s, buys: 40.0@v20 40.0@v13
+   Speed    greedy pickups: value 13 cost 31 (B=40) | fuel plan: feasible, 2 stop(s), 6 s, buys: 40.0@v20 40.0@v13
+   Economy  DP     pickups: value 0 cost 0 (B=10) | fuel plan: feasible, 1 stop(s), 3 s, buys: 40.0@v13
+   Economy  greedy pickups: value 0 cost 0 (B=10) | fuel plan: feasible, 1 stop(s), 3 s, buys: 40.0@v13
+circuit2 "Twin Lakes": V=22 E=30 checkpoints=10 shortcuts=2 fuel=2 nitro=2 deadEnds=1  [valid]
+   BFS from start: 22 vertices reachable, checkpoints 10/10
+   DFS: cycle=yes (back edge 3), components=1, dead ends: 18
+   lap route choices (bounded DFS): 100000
+   Balanced lap: 17 edges  dist   2572  time  124.7 s  fuel  69.8  cost 19.6078 | expanded D=58 A*=28  relaxed D=78 A*=45  costs equal: yes
+   Speed    lap: 17 edges  dist   2572  time  124.7 s  fuel  69.8  cost 27.1923 | expanded D=59 A*=31  relaxed D=79 A*=48  costs equal: yes
+   Economy  lap: 16 edges  dist   2542  time  126.9 s  fuel  67.1  cost 24.9611 | expanded D=58 A*=27  relaxed D=75 A*=44  costs equal: yes
+   Safety   lap: 17 edges  dist   2572  time  124.7 s  fuel  69.8  cost 22.9289 | expanded D=56 A*=36  relaxed D=78 A*=58  costs equal: yes
+   Speed    DP     pickups: value 26 cost 23 (B=40) | fuel plan: feasible, 2 stop(s), 6 s, buys: 40.0@v21 40.0@v21
+   Speed    greedy pickups: value 26 cost 23 (B=40) | fuel plan: feasible, 2 stop(s), 6 s, buys: 40.0@v21 40.0@v21
+   Economy  DP     pickups: value 13 cost 7 (B=10) | fuel plan: feasible, 1 stop(s), 3 s, buys: 40.0@v21
+   Economy  greedy pickups: value 13 cost 7 (B=10) | fuel plan: feasible, 1 stop(s), 3 s, buys: 40.0@v21
+circuit3 "Downtown Grid": V=26 E=42 checkpoints=10 shortcuts=3 fuel=2 nitro=2 deadEnds=1  [valid]
+   BFS from start: 26 vertices reachable, checkpoints 10/10
+   DFS: cycle=yes (back edge 2), components=1, dead ends: 25
+   lap route choices (bounded DFS): 100000
+   Balanced lap: 22 edges  dist   3584  time  168.6 s  fuel  74.4  cost 47.4349 | expanded D=83 A*=37  relaxed D=124 A*=65  costs equal: yes
+   Speed    lap: 23 edges  dist   3674  time  166.4 s  fuel  76.1  cost 63.3819 | expanded D=84 A*=40  relaxed D=126 A*=71  costs equal: yes
+   Economy  lap: 22 edges  dist   3584  time  193.6 s  fuel  66.6  cost 70.6735 | expanded D=83 A*=44  relaxed D=122 A*=73  costs equal: yes
+   Safety   lap: 24 edges  dist   3764  time  167.2 s  fuel  76.7  cost 38.8087 | expanded D=84 A*=40  relaxed D=140 A*=72  costs equal: yes
+   Speed    DP     pickups: value 0 cost 0 (B=40) | fuel plan: feasible, 2 stop(s), 6 s, buys: 40.0@v7 40.0@v16
+   Speed    greedy pickups: value 0 cost 0 (B=40) | fuel plan: feasible, 2 stop(s), 6 s, buys: 40.0@v7 40.0@v16
+   Economy  DP     pickups: value 13 cost 0 (B=10) | fuel plan: feasible, 1 stop(s), 3 s, buys: 40.0@v7
+   Economy  greedy pickups: value 13 cost 0 (B=10) | fuel plan: feasible, 1 stop(s), 3 s, buys: 40.0@v7
+
+Act 4 - events on Coastal Speedway (Speed preset, C3 -> C4):
+   t=0    route C3->C4: 1 edge(s), cost 5.4096
+   t=10  road 8 blocked
+   t=10  oil spill on road 8
+   t=10  speed limit on road 8
+   t=10   route C3->C4: 2 edge(s), cost 7.2937  (recalculated)
+   t=12  RoadBlock rejected: no such edge (target 999)
+   t=12   route C3->C4: 2 edge(s), cost 7.2937
+   t=25  SpeedRestriction on road 8 expired
+   t=25   route C3->C4: 2 edge(s), cost 7.2937  (recalculated)
+   t=30  OilSpill on road 8 expired
+   t=30   route C3->C4: 2 edge(s), cost 7.2937  (recalculated)
+   t=40  road 8 reopened
+   t=40   route C3->C4: 1 edge(s), cost 5.4096  (recalculated)
+
+Track generator (seed 5, k=2): OK, MST weight 2907.37, backtracking nodes 348
+   attempt 1: rejected - validator: no feasible fuel plan for a full race
+   attempt 2: accepted

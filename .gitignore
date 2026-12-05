@@ -1,0 +1,9 @@
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+__pycache__/
+report/report.html
+smoke_*.png
+racing_test_tmp_track.txt

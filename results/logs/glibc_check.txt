@@ -1,0 +1,8 @@
+Ubuntu: Ubuntu 24.04.5 LTS
+ldd (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+bin/racing_bench: GLIBC_2.38
+bin/racing_cli: GLIBC_2.35
+bin/racing_gui: GLIBC_2.38
+bin/racing_tests: GLIBC_2.35
+max: GLIBC_2.38

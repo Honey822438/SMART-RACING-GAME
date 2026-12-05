@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "configure (Release)", "type": "shell",
+      "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release" },
+    { "label": "build", "type": "shell", "command": "cmake --build build -j",
+      "dependsOn": "configure (Release)", "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"] },
+    { "label": "run tests", "type": "shell", "command": "./build/racing_tests", "dependsOn": "build" },
+    { "label": "run GUI", "type": "shell", "command": "./build/racing_gui", "dependsOn": "build" },
+    { "label": "run CLI", "type": "shell", "command": "./build/racing_cli", "dependsOn": "build" },
+    { "label": "sanitize + tests", "type": "shell",
+      "command": "cmake -S . -B build-asan -DCMAKE_BUILD_TYPE=Debug -DSANITIZE=ON -DBUILD_GUI=OFF && cmake --build build-asan -j && ./build-asan/racing_tests" }
+  ]
+}
